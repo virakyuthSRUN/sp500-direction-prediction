@@ -1,6 +1,8 @@
-# Predicting S&P 500 Daily Market Direction
+# Predicting S&P 500 and Other Assets Daily Market Direction
 
-Predict whether the S&P 500 index will **close higher (Up) or lower (Down) than its opening price** on a given trading day. The project combines classical statistical modelling, time-series analysis, and modern machine-learning classifiers applied to 15 years of daily OHLCV data (2010–2024).
+Predict whether the S&P 500 index and other assetswill **close higher (Up) or lower (Down) than its opening price** on a given trading day. The project combines classical statistical modelling, time-series analysis, and modern machine-learning classifiers applied to 15 years of daily OHLCV data (2010–2024).
+
+Try Here: https://markets-direction-prediction.streamlit.app/
 
 ---
 
